@@ -16,3 +16,5 @@
 - Przy wyborze hotelu filtrować pod kątem: duży basen (najlepiej z brodzikiem lub strefą dla dzieci) i sala zabaw
 - Sprawdzać zdjęcia i opinie basenu przed rezerwacją, nie tylko informację „jest basen”
 - Lokalizacja blisko wydarzenia (spacer na Atlas Arenę, bez korka po pokazie) się sprawdziła
+
+Następnym razem do sprawdzenia: [Łódź – atrakcje do sprawdzenia](lodz-atrakcje-do-sprawdzenia.md) (FlyPark, Mandoria).
