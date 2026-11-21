@@ -12,6 +12,12 @@ Wnioski z wyjazdu 11.2026: dzieciom zabrakło większego basenu i sali zabaw, wi
 - **Hopa Lupa** – kolorowe miasteczko ze zjeżdżalniami, trampolinami i torem przeszkód, dla dzieci w wieku przedszkolnym i wczesnoszkolnym
 - **Saltos Trampoline Park** – ul. Srebrzyńska 2/4
 
+## Poza Łodzią – Śląsk (ok. 1 h od Krakowa)
+
+| Atrakcja | Co to jest | Gdzie | Uwagi | Status |
+|---|---|---|---|---|
+| **Zajawka – Centrum Rozrywki Rodzinnej** | Sala zabaw: atrakcje dla dzieci, interaktywne gry ruchowe, kawiarnia dla rodziców | OTO Park, Siemianowice Śląskie | Otwarta 24.10.2026, więc to nowość. Dobra na jednodniowy wypad bez noclegu. Przed wyjazdem sprawdzić strefę dla 3–4-latka, ceny i godziny | Do sprawdzenia |
+
 ## Przy planowaniu
 - Na weekend: jeden dzień Orientarium **albo** Mandoria; FlyPark lub Hopa Lupa jako popołudniowe uzupełnienie
 - Przed wyjazdem sprawdzić aktualne ceny i godziny otwarcia oraz, w przypadku FlyParku, czy faktycznie już działa
