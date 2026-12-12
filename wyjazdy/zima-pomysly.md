@@ -15,3 +15,6 @@ Jedna linia = jeden pomysł. Przed wyjazdem sprawdzić śnieg (kamerki) i czy at
 ### Góra Żar – rozkład kolei, grudzień 2026 (wg profilu PKL Góra Żar)
 - pn–pt 1–23.12: 9:00–16:00 · sob–ndz 1–23.12: 9:00–18:00
 - 24.12: 9:00–14:00 · 25–30.12: 9:00–19:00 · 31.12: 9:00–3:00
+
+## Sale zabaw i atrakcje pod dachem (na zły dzień)
+- **Gliwice: Funzeum + Kolejkowo** – przełożone z 12.12, pełny plan w [gliwice-funzeum-kolejkowo.md](gliwice-funzeum-kolejkowo.md); wystawa w Kolejkowie trwa do 20.12
