@@ -1,0 +1,5 @@
+{
+  "name": "szachy-i-cwiczenia",
+  "private": true,
+  "dependencies": { "react": "^19.0.0", "react-dom": "^19.0.0", "playwright": "*" }
+}
